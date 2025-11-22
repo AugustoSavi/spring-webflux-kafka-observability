@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: million
+  threads:
+    virtual:
+      enabled: true
+  kafka:
+    bootstrap-servers: kafka:9092
+    topic: pedidos
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+      base-path: "/actuator"
+
+  endpoint:
+    prometheus:
+      enabled: true
+
+  metrics:
+    export:
+      prometheus:
+        enabled: true
